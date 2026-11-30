@@ -10,7 +10,7 @@ public class Main {
      * @param in
      * @return 1 - фигура с кол-вом сторон < 5; 2 - фигура с количеством сторон > 5
      */
-    public static int whichFigure(Scanner in) {
+    public static int whichfigure(scanner in) {
 
         System.out.printf(
                 "Выберите фигуру:\nСоздать фигуру с количеством сторон < 5: 1\nСоздать фигуру с количеством сторон > 5: 2\n");
@@ -138,6 +138,10 @@ public class Main {
             }
         }
 
+        /**
+         * main function the entry point of the program
+         * @param args
+         */
     public static void main(String args[]) {
 
         FigureCollection collection = new FigureCollection();
