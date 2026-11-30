@@ -32,6 +32,9 @@ public class PentagonMinus extends Figure{
         this.isReal = cSide >= 0 ? true : false;
     }
 
+    /**
+     * showing info for user via command line interface
+     */
     public void showInfo() {
         super.showInfo();
         System.out.printf("Координата цента Y: %d\nТип фигуры: %s\nШирина соторон: %.2f\nСуществует: %b\nДвумерная: %b\n", this.centerY, this.type, this.widthOfSides, this.isReal, this.isTwoDimensional);
